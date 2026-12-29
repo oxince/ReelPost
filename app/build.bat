@@ -1,10 +1,10 @@
 @echo off
-rem Baut ReelPost.exe mit dem Microsoft-C++-Compiler (Visual Studio 2022 Build Tools oder Community).
+rem Builds ReelPost.exe with the Microsoft C++ compiler (Visual Studio 2022 Build Tools or Community).
 setlocal
 set "VSWHERE=%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe"
-if not exist "%VSWHERE%" ( echo Visual Studio wurde nicht gefunden. & exit /b 1 )
+if not exist "%VSWHERE%" ( echo Visual Studio was not found. & exit /b 1 )
 for /f "usebackq tokens=*" %%i in (`"%VSWHERE%" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set "VSDIR=%%i"
-if not defined VSDIR ( echo Der C++-Compiler von Visual Studio fehlt. & exit /b 1 )
+if not defined VSDIR ( echo The Visual Studio C++ compiler is missing. & exit /b 1 )
 call "%VSDIR%\VC\Auxiliary\Build\vcvars64.bat" >nul || exit /b 1
 
 cd /d "%~dp0"
