@@ -1,0 +1,20 @@
+{
+  "name": "reelpost",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Ein Reel per Browser-Automation auf YouTube, TikTok, Instagram und Facebook hochladen",
+  "bin": {
+    "reelpost": "src/cli.js"
+  },
+  "scripts": {
+    "login": "node src/cli.js login",
+    "check": "node src/cli.js check"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

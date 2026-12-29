@@ -1,0 +1,21 @@
+# Gebautes
+/ReelPost*.exe
+/app/build/
+node_modules/
+
+# Persönliches und Testmaterial
+.profile/
+.data/
+debug/
+*.mp4
+*.mov
+*.log
+
+# Apples Emoji-Bilder haben keine freie Lizenz: höchstens lokal benutzen, nie einchecken
+/assets/emoji/apple.pak
+
+# Editoren und Windows
+.vs/
+.vscode/
+Thumbs.db
+desktop.ini
