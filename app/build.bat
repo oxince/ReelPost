@@ -22,4 +22,4 @@ cl /nologo /std:c++17 /utf-8 /O2 /MT /EHsc /MP /W3 ^
   /link /SUBSYSTEM:WINDOWS /INCREMENTAL:NO d3d11.lib dxgi.lib d3dcompiler.lib dwmapi.lib shell32.lib comdlg32.lib user32.lib gdi32.lib ole32.lib imm32.lib winmm.lib
 if errorlevel 1 exit /b 1
 echo.
-echo Fertig: ..\ReelPost.exe
+echo Done: ..\ReelPost.exe

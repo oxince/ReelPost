@@ -1,77 +1,79 @@
 <div align="center">
 
-<img src="docs/bilder/icon.png" width="96" alt="ReelPost-Icon">
+<img src="docs/images/icon.png" width="96" alt="ReelPost icon">
 
 # ReelPost
 
-**Ein Reel. Ein Klick. YouTube Shorts, TikTok, Instagram und Facebook.**
+**One reel. One click. YouTube Shorts, TikTok, Instagram and Facebook.**
 
-Windows-App, die dein Reel über dein eigenes Chrome überall hochlädt – ohne API-Schlüssel, ohne Abo, ohne Cloud dazwischen.
+A Windows app that uploads your reel everywhere through your own Chrome – no API keys, no subscription, no cloud in between.
 
 ![Windows 10/11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 ![C++17](https://img.shields.io/badge/App-C%2B%2B17%20%C2%B7%20DirectX%2011-111)
 ![Node](https://img.shields.io/badge/Engine-Node%20%E2%89%A5%2020.11-339933)
 
-<img src="docs/bilder/demo.gif" width="960" alt="ReelPost in 30 Sekunden: Video hineinziehen, Text und Emojis eingeben, Thumbnail wählen, auf vier Plattformen veröffentlichen, Klicks ansehen">
+English · [Deutsch](README.de.md)
 
-<sub>Echte App, nachgestellte Daten: Konten, Uploads und Zahlen im Film sind Beispiele, Wartezeiten sind gerafft.</sub>
+<img src="docs/images/demo.gif" width="960" alt="ReelPost in 30 seconds: drop in a video, type text and emojis, pick a thumbnail, publish to four platforms, check the views">
+
+<sub>Real app, staged data: accounts, uploads and numbers in the film are examples, waiting times are shortened. The app's interface is in German.</sub>
 
 </div>
 
-## Was es kann
+## What it does
 
-- **Überall auf einmal.** Video, Text, Hashtags und Titelbild einmal eingeben, ReelPost füllt die Upload-Seiten der vier Plattformen aus.
-- **Planen.** Tag und Uhrzeit wählen, die Windows-Aufgabenplanung postet dann von selbst, auch bei geschlossener App.
-- **Thumbnail-Studio.** Bestes Standbild aus dem Video picken oder ein Bild per Anweisung von ChatGPT oder Adobe Firefly bearbeiten lassen.
-- **TikTok Shop.** Produkte aus dem eigenen Shop suchen und im Video verlinken.
-- **Klicks im Blick.** Der Verlauf zeigt je Post die Aufrufe aller Plattformen und was seit dem letzten Mal dazukam.
-- **Probelauf.** Füllt alles aus, klickt aber nicht auf „Veröffentlichen“.
+- **Everywhere at once.** Enter video, text, hashtags and cover once; ReelPost fills in the upload pages of all four platforms.
+- **Scheduling.** Pick a day and time, and Windows Task Scheduler posts for you, even when the app is closed.
+- **Thumbnail studio.** Grab the best frame from the video, or let ChatGPT or Adobe Firefly edit an image from a written instruction.
+- **TikTok Shop.** Search products from your own shop and link them in the video.
+- **Views at a glance.** The history shows the views on every platform for each post, and what was added since the last check.
+- **Dry run.** Fills in everything but never clicks “Publish”.
 
-| Post planen | Thumbnail-Studio |
+| Schedule a post | Thumbnail studio |
 | :---: | :---: |
-| <img src="docs/bilder/planen.jpg" alt="Fenster „Post planen“ mit Tag und Uhrzeit"> | <img src="docs/bilder/thumbnail.jpg" alt="Thumbnail-Studio mit Filmstreifen und KI-Bearbeitung"> |
-| **TikTok-Shop-Produkte** | **Konten** |
-| <img src="docs/bilder/shop.jpg" alt="Auswahl der TikTok-Shop-Produkte"> | <img src="docs/bilder/konten.jpg" alt="Seite „Konten“ mit den vier Plattformen"> |
+| <img src="docs/images/schedule.jpg" alt="Scheduling dialog with day and time"> | <img src="docs/images/thumbnail.jpg" alt="Thumbnail studio with film strip and AI editing"> |
+| **TikTok Shop products** | **Accounts** |
+| <img src="docs/images/shop.jpg" alt="TikTok Shop product picker"> | <img src="docs/images/accounts.jpg" alt="Accounts page with the four platforms"> |
 
-## Loslegen
+## Getting started
 
-**Du brauchst:** Windows 10 oder 11, [Google Chrome](https://www.google.com/chrome), [Node.js](https://nodejs.org) ab 20.11 und zum Bauen Visual Studio 2022 mit „Desktopentwicklung mit C++“. Empfohlen: ffmpeg (`winget install Gyan.FFmpeg`) für Player und Thumbnail-Studio.
+**You need:** Windows 10 or 11, [Google Chrome](https://www.google.com/chrome), [Node.js](https://nodejs.org) 20.11 or newer and, to build the app, Visual Studio 2022 with “Desktop development with C++”. Recommended: ffmpeg (`winget install Gyan.FFmpeg`) for the player and the thumbnail studio.
 
-1. Repository herunterladen oder klonen.
-2. **`setup.bat`** doppelklicken. Das prüft die Voraussetzungen, lädt die Bausteine der Engine und baut `ReelPost.exe`.
-3. **`ReelPost.exe`** starten, **Konten → Anmelden**, in den vier Tabs einloggen, Fenster schließen. Fertig, das bleibt gespeichert.
+1. Download or clone this repository.
+2. Double-click **`setup.bat`**. It checks the requirements, downloads the engine's packages and builds `ReelPost.exe`.
+3. Start **`ReelPost.exe`**, go to **Konten → Anmelden** (Accounts → Sign in), sign in on all four tabs and close the window. That's it, the logins are kept.
 
-## So postest du
+## How to post
 
-1. **Video** ins Fenster ziehen.
-2. **Beschreibung** tippen. Der Smiley öffnet die Emoji-Auswahl (Suche auf Deutsch, `Esc` schließt).
-3. **Thumbnail → Erstellen**, im Filmstreifen das beste Bild wählen, **Übernehmen**. Kannst du auch weglassen.
-4. **Veröffentlichen** oder **Planen**. Beim Hochladen öffnet sich ein Chrome-Fenster: einfach machen lassen.
-5. Im **Verlauf** siehst du die Klicks. Ein Klick auf ein Logo öffnet den Post.
+1. Drag a **video** into the window.
+2. Type the **Beschreibung** (caption). The smiley opens the emoji picker (search terms are German, `Esc` closes it).
+3. **Thumbnail → Erstellen** (create), pick the best frame in the film strip, then **Übernehmen** (apply). Optional.
+4. **Veröffentlichen** (publish) or **Planen** (schedule). A Chrome window opens during the upload: just let it work.
+5. **Verlauf** (history) shows the views. Click a logo to open the post.
 
-> **Tipp:** Für den ersten Versuch unten den Schalter **Probelauf** einschalten.
+> **Tip:** For your first try, turn on the **Probelauf** (dry run) switch at the bottom.
 
-Alles Weitere, von Tastenkürzeln bis zur Kommandozeile, steht in der **[Anleitung](docs/ANLEITUNG.md)**.
+Everything else, from keyboard shortcuts to the command line, is in the **[manual](docs/MANUAL.md)**.
 
-## Wie es funktioniert
+## How it works
 
-<img src="docs/bilder/ablauf.png" width="960" alt="ReelPost.exe gibt den Auftrag an die Engine (Node, Playwright), die Chrome mit eigenem Profil bedient. Chrome lädt zu YouTube, TikTok, Instagram und Facebook hoch.">
+<img src="docs/images/flow.png" width="960" alt="ReelPost.exe hands the job to the engine (Node, Playwright), which drives Chrome with its own profile. Chrome uploads to YouTube, TikTok, Instagram and Facebook.">
 
-| Ordner | Inhalt |
+| Folder | Contents |
 | --- | --- |
-| `app` | Oberfläche und Build |
-| `engine` | Steuerung von Chrome, je Plattform eine Datei in `engine/src/platforms` |
-| `assets` | Schriften, Logos, Emojis |
-| `%LOCALAPPDATA%\ReelPost` | deine Daten: Chrome-Profil mit den Anmeldungen, Verlauf, Fehler-Screenshots |
+| `app` | User interface and build |
+| `engine` | Drives Chrome, one file per platform in `engine/src/platforms` |
+| `assets` | Fonts, logos, emojis |
+| `%LOCALAPPDATA%\ReelPost` | Your data: Chrome profile with the logins, history, error screenshots |
 
-Anmeldungen, Verlauf und Entwürfe liegen nur auf deinem PC und nie im Projektordner. Hochgeladen wird nur zu den Plattformen, die du auswählst. Bei der KI-Bildbearbeitung gehen Bild und Anweisung an OpenAI oder Adobe.
+Logins, history and drafts stay on your PC and never end up in the project folder. Videos are only uploaded to the platforms you select. AI image editing sends the image and your instruction to OpenAI or Adobe.
 
-## Bitte vorher lesen
+## Please read first
 
-ReelPost bedient die normalen Webseiten der Plattformen, weil es für private Konten kaum brauchbare Schnittstellen gibt. **Die Plattformen sehen automatisiertes Bedienen nicht vor und können Konten deswegen einschränken oder sperren.** Benutzung auf eigenes Risiko, nur für eigene Konten und eigene Inhalte, nicht für Massen-Uploads oder Spam.
+ReelPost operates the platforms' regular websites, because there are hardly any usable APIs for personal accounts. **The platforms do not intend their sites to be automated and may restrict or ban accounts for it.** Use it at your own risk, only for your own accounts and your own content, not for bulk uploads or spam.
 
-Ändert eine Plattform ihre Seite, bricht der betroffene Schritt mit einer Fehlermeldung ab, bis der Ablauf angepasst ist.
+If a platform changes its site, the affected step stops with an error message until the flow has been updated.
 
-## Lizenzen
+## Licenses
 
-Die verwendeten Bausteine und ihre Lizenzen stehen in [LIZENZEN.md](LIZENZEN.md).
+Third-party components and their licenses are listed in [THIRD-PARTY.md](THIRD-PARTY.md).

@@ -1,6 +1,6 @@
 # ReelPost – Anleitung
 
-Zurück zur [Übersicht](../README.md).
+Zurück zur [Übersicht](../README.de.md) · [English](MANUAL.md)
 
 ## Bedienung
 

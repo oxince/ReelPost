@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Ein Reel per Browser-Automation auf YouTube, TikTok, Instagram und Facebook hochladen",
+  "description": "Upload one reel to YouTube, TikTok, Instagram and Facebook through browser automation",
   "bin": {
     "reelpost": "src/cli.js"
   },
