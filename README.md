@@ -55,15 +55,7 @@ Alles Weitere, von Tastenkürzeln bis zur Kommandozeile, steht in der **[Anleitu
 
 ## Wie es funktioniert
 
-```mermaid
-flowchart LR
-    A["ReelPost.exe<br/>C++ · Dear ImGui"] -->|Auftrag| B["engine<br/>Node · Playwright"]
-    B -->|bedient| C["Dein Chrome<br/>eigenes Profil"]
-    C --> D[YouTube]
-    C --> E[TikTok]
-    C --> F[Instagram]
-    C --> G[Facebook]
-```
+<img src="docs/bilder/ablauf.png" width="960" alt="ReelPost.exe gibt den Auftrag an die Engine (Node, Playwright), die Chrome mit eigenem Profil bedient. Chrome lädt zu YouTube, TikTok, Instagram und Facebook hoch.">
 
 | Ordner | Inhalt |
 | --- | --- |
